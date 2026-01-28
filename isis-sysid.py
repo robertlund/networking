@@ -1,6 +1,6 @@
 import re
 
-val = input("Enter IP: ")
+val = input("Enter Loopback IP: ")
 ip = (val)
 padded_octets = [f'{x:>03}' for x in ip.split('.')]
 joined_octets = ''.join(padded_octets)
